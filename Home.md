@@ -13,3 +13,5 @@ export JEKYLL_GITHUB_TOKEN=<MY GITHUB ACCESS TOKEN WITH PUBLIC REPO ACCESS>
 ```
 
 This script pulls the currently [iNDS-Team/iNDS](https://github.com/iNDS-Team/iNDS) repo, then generates a Jekyll static website accordingly. Repository files are copied to this static website as they are ignored in a `.gitignore` file and manually uploaded after Github releases.
+
+We also copy `/Resources/required/AppIcon64.png` to `/CydiaIcon.png` in order to display a repository icon in Cydia.
