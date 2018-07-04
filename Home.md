@@ -11,3 +11,5 @@ cd /var/www-inds
 export JEKYLL_GITHUB_TOKEN=<MY GITHUB ACCESS TOKEN WITH PUBLIC REPO ACCESS>
 ./gensite.sh
 ```
+
+This script pulls the currently [iNDS-Team/iNDS](https://github.com/iNDS-Team/iNDS) repo, then generates a Jekyll static website accordingly. Repository files are copied to this static website as they are ignored in a `.gitignore` file and manually uploaded after Github releases.
