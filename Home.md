@@ -1,6 +1,6 @@
 Welcome to the iNDS-Theme wiki!
 
-Currently, the website is setup to run a cronjob every hour that executes the following script.
+Currently, the website is setup on a Linode instance to run a cronjob every hour that executes the following script. This project could be run on Github Pages, but I (@FrederickGeek8) felt that it is not in the spirit of Git or Github to be using it as a file-store instead of version control.
 
 ```bash
 #!/bin/bash
